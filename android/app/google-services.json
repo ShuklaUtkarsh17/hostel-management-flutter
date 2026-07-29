@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856860641423",
+    "project_id": "hostelmanagement-c66fb",
+    "storage_bucket": "hostelmanagement-c66fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856860641423:android:b1d158a0033e3135f6c8fa",
+        "android_client_info": {
+          "package_name": "com.example.hostel_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeFGQBABWaAvE6UUkZhE741WbWHmOvwcs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

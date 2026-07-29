@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Only signed-in staff (anyone who has registered an account in the app)
+    // can read/write hostel data. For a real deployment, tighten this to
+    // check a custom "staff" claim or role field instead of just "signed in".
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}
