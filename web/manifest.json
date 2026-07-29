@@ -1,6 +1,6 @@
 {
-    "name": "hostel_management",
-    "short_name": "hostel_management",
+    "name": "MyHomePro",
+    "short_name": "MyHomePro",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
